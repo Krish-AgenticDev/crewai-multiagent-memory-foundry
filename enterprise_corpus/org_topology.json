@@ -1,0 +1,23 @@
+{
+  "organization": "VertexGrid Systems",
+  "headcount_total": 84,
+  "divisions": [
+    {
+      "division_name": "Platform Reliability",
+      "director": "Nadia",
+      "squads": [
+        {"squad": "Core Telemetry", "engineers": 6},
+        {"squad": "Cloud Kubernetes", "engineers": 5},
+        {"squad": "Security Gateways", "engineers": 4}
+      ]
+    },
+    {
+      "division_name": "Applied AI Systems",
+      "director": "Rohan",
+      "squads": [
+        {"squad": "Agent Orchestration", "engineers": 7},
+        {"squad": "Evaluation Infrastructure", "engineers": 4}
+      ]
+    }
+  ]
+}

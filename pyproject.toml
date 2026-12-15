@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crewai-multiagent-memory-foundry"
+version = "1.0.0"
+description = "Enterprise CrewAI Multi-Agent Foundry integrating Mem0 personalized graph memory, hierarchical STM/LTM/Entity stores, heterogeneous knowledge pipelines, multimodal vision crews, and task guardrails."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crewai>=0.86.0",
+    "crewai-tools>=0.17.0",
+    "docling>=2.12.0",
+    "google-generativeai>=0.8.0",
+    "langchain-google-genai>=2.0.0",
+    "mem0ai>=0.1.30",
+    "pydantic>=2.9.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+foundry-cli = "memory_foundry.foundry_runner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,6 @@
+record_id,account_id,operator_note,satisfaction_score
+1,201,"Cold-start latency improved noticeably after enabling connection pooling.",5
+2,202,"Need granular webhook alert filters inside the incident triage view.",3
+3,203,"Batch CSV export works cleanly across mobile and desktop viewports.",4
+4,204,"Audit log export discovery could be surfaced higher in navigation.",3
+5,205,"Support team resolved SSO misconfiguration within fifteen minutes.",5

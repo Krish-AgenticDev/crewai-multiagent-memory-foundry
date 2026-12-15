@@ -1,0 +1,11 @@
+# Multi-Agent Orchestration & Cognitive Memory
+crewai>=0.86.0
+crewai-tools>=0.17.0
+mem0ai>=0.1.30
+
+# Knowledge Extraction & Multimodal Providers
+docling>=2.12.0
+google-generativeai>=0.8.0
+langchain-google-genai>=2.0.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
